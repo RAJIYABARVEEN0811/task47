@@ -1,0 +1,140 @@
+body{
+
+    margin:0;
+    
+    padding:0;
+    
+    font-family:Arial;
+    
+    background:#f2f4f7;
+    
+    }
+    
+    
+    .container{
+    
+    width:450px;
+    
+    margin:40px auto;
+    
+    padding:25px;
+    
+    background:white;
+    
+    border-radius:15px;
+    
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+    
+    text-align:center;
+    
+    }
+    
+    
+    h1{
+    
+    color:#1565c0;
+    
+    }
+    
+    
+    input{
+    
+    width:80%;
+    
+    padding:12px;
+    
+    margin-top:10px;
+    
+    border:1px solid #ccc;
+    
+    border-radius:8px;
+    
+    font-size:16px;
+    
+    outline:none;
+    
+    }
+    
+    
+    input:focus{
+    
+    border:2px solid #1565c0;
+    
+    }
+    
+    
+    button{
+    
+    padding:10px 18px;
+    
+    margin:8px;
+    
+    border:none;
+    
+    border-radius:8px;
+    
+    background:#1976d2;
+    
+    color:white;
+    
+    font-size:15px;
+    
+    cursor:pointer;
+    
+    }
+    
+    
+    button:hover{
+    
+    background:#1258a8;
+    
+    }
+    
+    
+    .todo{
+    
+    margin-top:15px;
+    
+    padding:15px;
+    
+    background:#eeeeee;
+    
+    border-radius:10px;
+    
+    display:flex;
+    
+    justify-content:space-between;
+    
+    align-items:center;
+    
+    }
+    
+    
+    .todo h3{
+    
+    margin:0;
+    
+    color:#333;
+    
+    }
+    
+    
+    .todo button{
+    
+    background:#43a047;
+    
+    }
+    
+    
+    .todo button:hover{
+    
+    background:#2e7d32;
+    
+    }
+    
+    
+    hr{
+    
+    margin:20px 0;
+    
+    }
